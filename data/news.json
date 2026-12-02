@@ -29,6 +29,30 @@
       }
     },
     {
+      "id": "2026-11-30-gle-euro-ncap",
+      "date": "2026-11-30",
+      "cat": "기술",
+      "kr": "국내 판매 중",
+      "title": "신형 GLE, 새 기준 Euro NCAP 안전 평가 별 5개",
+      "points": [
+        "신형 Mercedes-Benz GLE가 더 엄격해진 2026년 Euro NCAP 안전 평가에서 최고 등급인 별 5개를 받았습니다.",
+        "Euro NCAP에 따르면 GLE는 이번 평가에서 안전 주행(Safe Driving)과 충돌 회피(Crash Avoidance) 부문 선두를 차지했습니다.",
+        "Euro NCAP은 GLE가 네 가지 안전 단계 모두에서 뛰어난 성능을 보였다고 평가했습니다."
+      ],
+      "note": "유럽 Euro NCAP 평가 결과이며, 부분변경 더 뉴 GLE는 11월 국내 출시됐습니다.",
+      "photos": [],
+      "links": [
+        {
+          "href": "gle.html",
+          "label": "GLE 보기"
+        }
+      ],
+      "src": {
+        "name": "Mercedes-Benz Media",
+        "url": "https://media.mercedes-benz.com/article/b907be61-a603-4846-a9c5-9f08ca7fe849"
+      }
+    },
+    {
       "id": "2026-11-27-startup-autobahn-korea",
       "date": "2026-11-27",
       "cat": "기술",
