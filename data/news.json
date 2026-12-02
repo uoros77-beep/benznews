@@ -40,7 +40,15 @@
         "Euro NCAP은 GLE가 네 가지 안전 단계 모두에서 뛰어난 성능을 보였다고 평가했습니다."
       ],
       "note": "유럽 Euro NCAP 평가 결과이며, 부분변경 더 뉴 GLE는 11월 국내 출시됐습니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-11-30-gle-euro-ncap.jpg",
+          "alt": "신형 GLE, 새 기준 Euro NCAP 안전 평가 별 5개",
+          "credit": "Mercedes-Benz Media",
+          "w": 1600,
+          "h": 1067
+        }
+      ],
       "links": [
         {
           "href": "gle.html",
