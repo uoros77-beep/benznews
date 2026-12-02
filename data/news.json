@@ -1,6 +1,31 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "id": "2026-12-01-meta-ai-glasses",
+      "date": "2026-12-01",
+      "cat": "기술",
+      "kr": "해당 없음",
+      "title": "벤츠, 메타 AI 안경과 손잡고 차 안 경험 넓힌다",
+      "points": [
+        "Mercedes-Benz와 Meta가 12월 1일 전략적 협업을 발표했습니다. Mercedes-Benz는 Meta의 AI 안경을 차 안 경험에 직접 연동하는 첫 자동차 회사가 됩니다.",
+        "운전자는 내비게이션 안내, Mercedes-Benz 가상 비서, 문자 메시지, 개인 통화를 AI 안경으로 들을 수 있고, 음악과 라디오는 그대로 차 스피커로 나옵니다.",
+        "미국에서 내년부터 동승석 디스플레이를 갖춘 MB.OS 모델(예: 2027년형 CLA, GLB, C-Class Electric, GLC Electric, EQS, GLE, GLS, S-Class 등)에 도입할 계획입니다."
+      ],
+      "note": "미국 도입 계획 발표이며, 국내 적용 여부와 시기는 아직 발표되지 않았습니다.",
+      "photos": [
+        {
+          "src": "https://www.wikitree.co.kr/articles/1179533",
+          "alt": "벤츠와 메타 AI 안경 협업",
+          "credit": "위키트리"
+        }
+      ],
+      "links": [],
+      "src": {
+        "name": "Mercedes-Benz USA",
+        "url": "https://media.mbusa.com/news/mercedes-benz-and-meta-announce-strategic-collaboration-to-integrate-ai-glasses-into-the-in-car-experience"
+      }
+    },
     {
       "id": "2026-11-27-startup-autobahn-korea",
       "date": "2026-11-27",
