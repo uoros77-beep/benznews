@@ -15,9 +15,11 @@
       "note": "미국 도입 계획 발표이며, 국내 적용 여부와 시기는 아직 발표되지 않았습니다.",
       "photos": [
         {
-          "src": "https://www.wikitree.co.kr/articles/1179533",
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-01-meta-ai-glasses.jpg",
           "alt": "벤츠와 메타 AI 안경 협업",
-          "credit": "위키트리"
+          "credit": "위키트리",
+          "w": 1200,
+          "h": 676
         }
       ],
       "links": [],
