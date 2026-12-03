@@ -1,0 +1,31 @@
+# 메인페이지 카톡 공유 그림 · 매일 0시 10분(한국시간) 날짜를 보고 다시 만듦
+# 달이 바뀌면 "N월 프로모션", 12월 크리스마스 · 1월 새해 · 설 · 추석 기간에는 그 분위기로 자동 교체
+name: og-season
+on:
+  schedule:
+    - cron: "10 15 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  og:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: 글꼴 · 도구 설치
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-liberation
+          pip install pillow
+      - name: 그림 만들기
+        run: python scripts/og_season.py
+      - name: 저장
+        run: |
+          git config user.name  "benznews-bot"
+          git config user.email "bot@benznews.net"
+          git add og/index.jpg
+          git diff --cached --quiet || git commit -m "카톡 공유 그림 자동 교체 $(TZ=Asia/Seoul date +%F)"
+          git pull --rebase -q origin main || true
+          git push
