@@ -13,7 +13,15 @@
         "팀은 23경기에서 13번 우승했으며, 조지 러셀도 3번 우승해 드라이버 순위 3위로 시즌을 마쳤습니다."
       ],
       "note": "F1 팀 소식으로 차량 판매와는 관계가 없습니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-07-f1-double-title.jpg",
+          "alt": "Mercedes F1, 6년 만에 드라이버·팀 동시 우승",
+          "credit": "파이낸셜뉴스",
+          "w": 1155,
+          "h": 725
+        }
+      ],
       "links": [],
       "src": {
         "name": "파이낸셜뉴스",
