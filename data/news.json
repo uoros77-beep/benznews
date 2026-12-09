@@ -13,7 +13,15 @@
         "AMGFORCE Sport+ 주행 모드에서는 변속감과 6기통 엔진 사운드를 재현하고, 리어 액슬 스티어링(최대 4.5도)도 선택할 수 있습니다."
       ],
       "note": "해외 공개 모델로, 벤츠코리아의 국내 출시 발표는 아직 없습니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-09-amg-c53-electric.jpg",
+          "alt": "최고 680마력, Mercedes-AMG Electric C 53 공개",
+          "credit": "Mercedes-Benz Media",
+          "w": 1600,
+          "h": 1067
+        }
+      ],
       "links": [],
       "src": {
         "name": "Mercedes-Benz Media",
