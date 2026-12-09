@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "id": "2026-12-09-amg-c53-electric",
+      "date": "2026-12-09",
+      "cat": "신차",
+      "kr": "국내 출시 미정",
+      "title": "최고 680마력, Mercedes-AMG Electric C 53 공개",
+      "points": [
+        "Mercedes-AMG가 전기 C-클래스의 고성능 모델 C 53을 공개했습니다. 앞뒤 모터 2개와 AMG Performance 4MATIC 사륜구동으로 최고 500kW(680마력), 최대토크 1,080Nm를 냅니다.",
+        "0-100km/h 가속은 3.2초, 94kWh 배터리로 WLTP 기준 최대 666km를 달리며, 최대 330kW 급속충전으로 10-80% 충전에 22분이 걸립니다.",
+        "AMGFORCE Sport+ 주행 모드에서는 변속감과 6기통 엔진 사운드를 재현하고, 리어 액슬 스티어링(최대 4.5도)도 선택할 수 있습니다."
+      ],
+      "note": "해외 공개 모델로, 벤츠코리아의 국내 출시 발표는 아직 없습니다.",
+      "photos": [],
+      "links": [],
+      "src": {
+        "name": "Mercedes-Benz Media",
+        "url": "https://media.mercedes-benz.com/en/article/ab3da0d8-a4db-489d-a168-63de147dfd5f"
+      }
+    },
     {
       "id": "2026-12-07-f1-double-title",
       "date": "2026-12-07",
