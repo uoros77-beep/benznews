@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "id": "2026-12-10-amg-cle-646",
+      "date": "2026-12-10",
+      "cat": "신차",
+      "kr": "국내 출시 미정",
+      "title": "Mercedes-AMG CLE 646, 뉘르부르크링 신기록",
+      "points": [
+        "30대 한정 Mercedes-AMG CLE 646 스페셜 모델이 뉘르부르크링 노르트슐라이페에서 7분14초616을 기록해 중형급 최고 기록을 세웠습니다.",
+        "AMG 4.0리터 V8 바이터보 엔진이 646PS(475kW), 최대토크 850Nm를 내며, 후륜구동으로 0-200km/h 11.4초, 최고속도 310km/h입니다.",
+        "Mercedes-AMG PureSpeed에 이은 Mercedes-Benz 미토스(Mythos) 시리즈 두 번째 모델입니다."
+      ],
+      "note": "해외 공개 한정 모델로, 벤츠코리아의 국내 출시 발표는 없습니다.",
+      "photos": [],
+      "links": [],
+      "src": {
+        "name": "Mercedes-Benz Media",
+        "url": "https://media.mercedes-benz.com/article/63b8daac-add1-4ede-9cb0-2441f6097ef5"
+      }
+    },
+    {
+      "id": "2026-12-10-museum-15-million",
+      "date": "2026-12-10",
+      "cat": "브랜드",
+      "kr": "해당 없음",
+      "title": "메르세데스-벤츠 박물관, 누적 방문객 1,500만 명 돌파",
+      "points": [
+        "2006년 5월 19일 문을 연 슈투트가르트 메르세데스-벤츠 박물관이 20년 만에 누적 방문객 1,500만 명을 넘어섰습니다.",
+        "9개 층, 약 16,500㎡ 전시 공간에 차량 약 160대를 전시하며, 1886년 자동차 발명부터 이어진 브랜드 역사를 보여줍니다."
+      ],
+      "note": "독일 슈투트가르트의 브랜드 박물관 소식으로, 국내 판매 차량과는 관련이 없습니다.",
+      "photos": [],
+      "links": [],
+      "src": {
+        "name": "Mercedes-Benz Media",
+        "url": "https://media.mercedes-benz.com/article/bb280b49-f4ca-4b6a-b4c7-afbcf083d14e"
+      }
+    },
     {
       "id": "2026-12-09-amg-c53-electric",
       "date": "2026-12-09",
