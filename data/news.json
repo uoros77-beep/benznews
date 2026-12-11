@@ -13,7 +13,15 @@
         "Mercedes-AMG PureSpeed에 이은 Mercedes-Benz 미토스(Mythos) 시리즈 두 번째 모델입니다."
       ],
       "note": "해외 공개 한정 모델로, 벤츠코리아의 국내 출시 발표는 없습니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-10-amg-cle-646.jpg",
+          "alt": "Mercedes-AMG CLE 646, 뉘르부르크링 신기록",
+          "credit": "Mercedes-Benz Media",
+          "w": 1600,
+          "h": 1067
+        }
+      ],
       "links": [],
       "src": {
         "name": "Mercedes-Benz Media",
@@ -31,7 +39,15 @@
         "9개 층, 약 16,500㎡ 전시 공간에 차량 약 160대를 전시하며, 1886년 자동차 발명부터 이어진 브랜드 역사를 보여줍니다."
       ],
       "note": "독일 슈투트가르트의 브랜드 박물관 소식으로, 국내 판매 차량과는 관련이 없습니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-10-museum-15-million.jpg",
+          "alt": "메르세데스-벤츠 박물관, 누적 방문객 1,500만 명 돌파",
+          "credit": "Mercedes-Benz Media",
+          "w": 1600,
+          "h": 1200
+        }
+      ],
       "links": [],
       "src": {
         "name": "Mercedes-Benz Media",
