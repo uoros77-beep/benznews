@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "id": "2026-12-11-vle-euro-ncap",
+      "date": "2026-12-11",
+      "cat": "기술",
+      "kr": "국내 출시 미정",
+      "title": "전기 MPV VLE, Euro NCAP 안전 평가 별 5개",
+      "points": [
+        "Mercedes-Benz VLE가 새로 바뀐 Euro NCAP 2026 기준에서 최고 등급인 별 5개를 받았습니다. 이 기준으로 평가받은 첫 순수 전기 Mercedes-Benz입니다.",
+        "사고 예방(Crash Avoidance) 부문에서 91%를 받아 Euro NCAP 평가 중 가장 높은 점수를 기록했고, 나머지 세 안전 단계도 모두 90%를 넘었습니다.",
+        "주행 보조 평가(Assisted Driving Grading)에서도 최고 등급인 'Very Good'을 받았습니다."
+      ],
+      "note": "VLE는 해외에서 판매 중인 모델로, 벤츠코리아의 국내 출시 발표는 아직 없습니다.",
+      "photos": [],
+      "links": [
+        {
+          "href": "vle.html",
+          "label": "VLE 보기"
+        }
+      ],
+      "src": {
+        "name": "Mercedes-Benz Media",
+        "url": "https://media.mercedes-benz.com/article/e11c719a-dc4b-431e-930a-34489994ed6f"
+      }
+    },
     {
       "id": "2026-12-10-amg-cle-646",
       "date": "2026-12-10",
