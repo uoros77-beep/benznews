@@ -13,7 +13,15 @@
         "주행 보조 평가(Assisted Driving Grading)에서도 최고 등급인 'Very Good'을 받았습니다."
       ],
       "note": "VLE는 해외에서 판매 중인 모델로, 벤츠코리아의 국내 출시 발표는 아직 없습니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-11-vle-euro-ncap.jpg",
+          "alt": "전기 MPV VLE, Euro NCAP 안전 평가 별 5개",
+          "credit": "Mercedes-Benz Media",
+          "w": 1600,
+          "h": 900
+        }
+      ],
       "links": [
         {
           "href": "vle.html",
