@@ -49,7 +49,15 @@
         "영상과 관련 콘텐츠는 유튜브, 인스타그램, 틱톡 등 여러 소셜미디어에서 공개됩니다."
       ],
       "note": "영상에 나오는 Electric CLA는 국내에서 판매 중인 모델입니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-14-coca-cola-140-cla.jpg",
+          "alt": "벤츠·코카콜라 140주년, 산타가 Electric CLA를 탄다",
+          "credit": "Automotive Addicts",
+          "w": 1024,
+          "h": 576
+        }
+      ],
       "links": [
         {
           "href": "cla-electric.html",
