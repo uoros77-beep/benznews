@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "id": "2026-12-14-winter-lounge-yongpyong",
@@ -35,6 +35,30 @@
       "src": {
         "name": "이투데이",
         "url": "https://www.etoday.co.kr/news/view/2660351"
+      }
+    },
+    {
+      "id": "2026-12-14-coca-cola-140-cla",
+      "date": "2026-12-14",
+      "cat": "브랜드",
+      "kr": "해당 없음",
+      "title": "벤츠·코카콜라 140주년, 산타가 Electric CLA를 탄다",
+      "points": [
+        "메르세데스-벤츠와 코카콜라가 함께 140주년을 기념하는 글로벌 연말 광고 캠페인을 선보였습니다. 두 브랜드 모두 1886년에 시작돼 2026년이 140주년입니다.",
+        "30초 길이의 연말 영상에서 선물 배달을 마친 산타가 썰매 대신 2027년형 CLA 350 4MATIC Electric 세단을 타고 눈 덮인 길을 달리며 코카콜라를 즐깁니다.",
+        "영상과 관련 콘텐츠는 유튜브, 인스타그램, 틱톡 등 여러 소셜미디어에서 공개됩니다."
+      ],
+      "note": "영상에 나오는 Electric CLA는 국내에서 판매 중인 모델입니다.",
+      "photos": [],
+      "links": [
+        {
+          "href": "cla-electric.html",
+          "label": "Electric CLA 보기"
+        }
+      ],
+      "src": {
+        "name": "Automotive Addicts",
+        "url": "https://www.automotiveaddicts.com/127608/mercedes-benz-coca-cola-celebrate-140-years-santa-trades-sleigh-electric-cla"
       }
     },
     {
