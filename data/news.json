@@ -13,7 +13,15 @@
         "벤츠 고객은 차량 키 또는 '메르세데스-벤츠 서클' 앱 인증으로 입장할 수 있으며, 발왕산 정상에는 G-클래스도 전시됩니다."
       ],
       "note": "라운지에 전시된 더 뉴 GLS와 더 뉴 V-클래스는 국내에서 판매 중인 모델입니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-14-winter-lounge-yongpyong.jpg",
+          "alt": "벤츠코리아, 모나 용평에 고객 전용 윈터 라운지 오픈",
+          "credit": "이투데이",
+          "w": 1200,
+          "h": 800
+        }
+      ],
       "links": [
         {
           "href": "gls.html",
