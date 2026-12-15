@@ -81,7 +81,15 @@
         "실내용 MANUFAKTUR 가죽 색상 6가지와 새 카본 매트 트림도 추가됐습니다."
       ],
       "note": "이번 신규 옵션의 국내 적용 여부는 아직 발표되지 않았습니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-14-amg-gt4-orange-record.jpg",
+          "alt": "Mercedes-AMG GT 4도어 쿠페, 기록차 닮은 오렌지 패키지",
+          "credit": "Mercedes-Benz Media",
+          "w": 1600,
+          "h": 1200
+        }
+      ],
       "links": [],
       "src": {
         "name": "Mercedes-Benz Media",
