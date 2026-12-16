@@ -15,11 +15,9 @@
       "note": "벤츠코리아가 12월 17일 국내 출시와 가격을 공식 발표한 모델입니다.",
       "photos": [
         {
-          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-17-g63-dark-night.jpg",
+          "src": "https://cdn.mobilitypost.co.kr/news/photo/202612/4953_8759_1258.jpg",
           "alt": "Mercedes-AMG G 63 마누팍투어 다크 나이트 에디션",
-          "credit": "메르세데스-벤츠 코리아",
-          "w": 600,
-          "h": 351
+          "credit": "메르세데스-벤츠 코리아"
         }
       ],
       "links": [
@@ -29,8 +27,8 @@
         }
       ],
       "src": {
-        "name": "아시아경제",
-        "url": "https://view.asiae.co.kr/article/2026121708082868229"
+        "name": "월요신문",
+        "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322269"
       }
     },
     {
