@@ -13,7 +13,15 @@
         "4.0리터 V8 바이터보 엔진으로 최고 585마력, 최대 토크 86.7kgf·m를 냅니다. 투명 보닛 기능과 오프로드 콕핏도 갖췄습니다."
       ],
       "note": "벤츠코리아가 12월 17일 국내 출시와 가격을 공식 발표한 모델입니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-17-g63-dark-night.jpg",
+          "alt": "Mercedes-AMG G 63 다크 나이트 에디션 국내 출시",
+          "credit": "아시아경제",
+          "w": 1160,
+          "h": 610
+        }
+      ],
       "links": [
         {
           "href": "gclass-color.html",
