@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "id": "2026-12-17-g63-dark-night",
@@ -90,6 +90,25 @@
       "src": {
         "name": "Mercedes-Benz Media",
         "url": "https://media.mercedes-benz.com/article/f568678a-89e1-431d-a9a7-cf51ae45fc4b"
+      }
+    },
+    {
+      "id": "2026-12-16-e-class-w211-25",
+      "date": "2026-12-16",
+      "cat": "브랜드",
+      "kr": "해당 없음",
+      "title": "E-클래스 W211 탄생 25주년, 혁신을 돌아보다",
+      "points": [
+        "메르세데스-벤츠 클래식이 4세대 E-클래스(W211) 25주년을 맞아 그 역사를 소개했습니다. 2002년 1월 브뤼셀 모터쇼에서 처음 공개됐고, 2009년까지 150만 대 넘게 생산됐습니다.",
+        "E-클래스 최초의 에어 서스펜션 AIRMATIC DC, 4존 자동 공조, 전자식 브레이크 SBC를 갖췄고, 2006년에는 PRE-SAFE가 더해졌습니다.",
+        "메르세데스-벤츠 클래식은 지금도 W211 오너를 위해 순정 부품을 공급하고 있습니다."
+      ],
+      "note": "2009년에 생산이 끝난 모델의 역사를 다룬 소식입니다.",
+      "photos": [],
+      "links": [],
+      "src": {
+        "name": "Mercedes-Benz Media",
+        "url": "https://media.mercedes-benz.com/article/38b5cae8-1c4e-447f-a728-f011ccf84df3"
       }
     },
     {
