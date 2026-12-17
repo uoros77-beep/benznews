@@ -66,6 +66,31 @@
       }
     },
     {
+      "id": "2026-12-16-purespeed-champions",
+      "date": "2026-12-16",
+      "cat": "신차",
+      "kr": "국내 출시 미정",
+      "title": "전 세계 단 3대, Mercedes-AMG PureSpeed 챔피언 에디션",
+      "points": [
+        "Mercedes-AMG가 F1 드라이버·컨스트럭터 동시 우승을 기념해 PureSpeed '월드 챔피언스 에디션'을 시즌 마지막 대회가 열린 아부다비에서 선보였습니다. 전 세계에 단 3대뿐입니다.",
+        "올해 우승한 F1 경주차 W17의 디자인을 그대로 옮긴 전용 도색을 입혔고, 안토넬리와 러셀 두 드라이버, 토토 볼프 팀 대표의 서명이 들어갑니다.",
+        "PureSpeed는 지붕과 앞유리가 없는 2인승 오픈 고성능차로, 벤츠의 특별 한정판 '미토스(Mythos)' 시리즈 첫 모델입니다."
+      ],
+      "note": "해외에서 공개된 3대 한정 모델로, 국내 출시 발표는 없습니다.",
+      "photos": [
+        {
+          "src": "https://iamsport.ro/uploads/modules/news/0/2026/12/5/63376/1796486689ec95bfc7.jpg",
+          "alt": "Mercedes-AMG PureSpeed 월드 챔피언스 에디션",
+          "credit": "Mercedes-AMG"
+        }
+      ],
+      "links": [],
+      "src": {
+        "name": "Mercedes-Benz Media",
+        "url": "https://media.mercedes-benz.com/article/f568678a-89e1-431d-a9a7-cf51ae45fc4b"
+      }
+    },
+    {
       "id": "2026-12-15-amg-glc53-electric",
       "date": "2026-12-15",
       "cat": "신차",
