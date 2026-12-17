@@ -125,6 +125,36 @@
       }
     },
     {
+      "id": "2026-12-15-glc-india-award",
+      "date": "2026-12-15",
+      "cat": "브랜드",
+      "kr": "국내 판매 중",
+      "title": "Electric GLC, 인도 '올해의 차' 프리미엄 부문 수상",
+      "points": [
+        "Electric GLC가 12월 15일 인도 뉴델리에서 열린 '인도 올해의 차(ICOTY) 2027' 시상식에서 프리미엄 카 상을 받았습니다.",
+        "자동차 기자 19명으로 이루어진 심사위원단이 최종 후보 10대를 평가했습니다. Electric CLA와 Mercedes-AMG E 53 플러그인 하이브리드도 최종 후보에 올랐습니다.",
+        "인도에서는 GLC 400 4MATIC 한 가지로 판매됩니다. 94kWh 배터리와 모터 2개를 갖췄고, 0-100km/h 가속은 4.3초입니다."
+      ],
+      "note": "인도 현지 수상 소식과 제원입니다. Electric GLC는 국내에서도 판매 중입니다.",
+      "photos": [
+        {
+          "src": "https://media.evoindia.com/mercedes-benz-glc-electric-wins-premium-car-award-by-icoty-2-261215-213558-ce188c1c80fec125eec71fe3-1400x934.webp",
+          "alt": "인도 올해의 차 프리미엄 카 상을 받은 Electric GLC",
+          "credit": "evo India"
+        }
+      ],
+      "links": [
+        {
+          "href": "glc-detail.html",
+          "label": "Electric GLC 보기"
+        }
+      ],
+      "src": {
+        "name": "evo India",
+        "url": "https://www.evoindia.com/article/mercedes-benz-glc-electric-wins-premium-car-award-by-icoty-2027"
+      }
+    },
+    {
       "id": "2026-12-14-winter-lounge-yongpyong",
       "date": "2026-12-14",
       "cat": "국내",
