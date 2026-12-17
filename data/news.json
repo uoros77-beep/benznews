@@ -79,9 +79,11 @@
       "note": "해외에서 공개된 3대 한정 모델로, 국내 출시 발표는 없습니다.",
       "photos": [
         {
-          "src": "https://iamsport.ro/uploads/modules/news/0/2026/12/5/63376/1796486689ec95bfc7.jpg",
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-16-purespeed-champions.jpg",
           "alt": "Mercedes-AMG PureSpeed 월드 챔피언스 에디션",
-          "credit": "Mercedes-AMG"
+          "credit": "Mercedes-AMG",
+          "w": 739,
+          "h": 415
         }
       ],
       "links": [],
