@@ -104,7 +104,15 @@
         "메르세데스-벤츠 클래식은 지금도 W211 오너를 위해 순정 부품을 공급하고 있습니다."
       ],
       "note": "2009년에 생산이 끝난 모델의 역사를 다룬 소식입니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-16-e-class-w211-25.jpg",
+          "alt": "E-클래스 W211 탄생 25주년, 혁신을 돌아보다",
+          "credit": "Mercedes-Benz Media",
+          "w": 1600,
+          "h": 1301
+        }
+      ],
       "links": [],
       "src": {
         "name": "Mercedes-Benz Media",
