@@ -138,9 +138,11 @@
       "note": "인도 현지 수상 소식과 제원입니다. Electric GLC는 국내에서도 판매 중입니다.",
       "photos": [
         {
-          "src": "https://media.evoindia.com/mercedes-benz-glc-electric-wins-premium-car-award-by-icoty-2-261215-213558-ce188c1c80fec125eec71fe3-1400x934.webp",
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-15-glc-india-award.jpg",
           "alt": "인도 올해의 차 프리미엄 카 상을 받은 Electric GLC",
-          "credit": "evo India"
+          "credit": "evo India",
+          "w": 1400,
+          "h": 934
         }
       ],
       "links": [
