@@ -72,7 +72,15 @@
         "DTM, IMSA, FIA WEC, 뉘르부르크링 24시 등 세계 여러 GT 레이스에 참가합니다."
       ],
       "note": "모터스포츠 브랜드 소식으로, 국내 판매 차량과는 관련이 없습니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-17-amg-gt3-drivers-2027.jpg",
+          "alt": "Mercedes-AMG 모터스포츠, 2027년 GT 레이싱 드라이버 13명 발표",
+          "credit": "Mercedes-Benz Media",
+          "w": 1600,
+          "h": 900
+        }
+      ],
       "links": [],
       "src": {
         "name": "Mercedes-Benz Media",
