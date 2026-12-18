@@ -13,7 +13,15 @@
         "이번 소개는 브랜드 140주년 캠페인 「140 Years of Innovation」의 하나입니다."
       ],
       "note": "브랜드 역사를 돌아보는 소식으로, 국내 판매 차량과는 관련이 없습니다.",
-      "photos": [],
+      "photos": [
+        {
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-17-classic-2027.jpg",
+          "alt": "2027년 벤츠 클래식 기념일, 300 SL 레이싱카 75주년",
+          "credit": "Mercedes-Benz Media",
+          "w": 1600,
+          "h": 1167
+        }
+      ],
       "links": [],
       "src": {
         "name": "Mercedes-Benz Media",
