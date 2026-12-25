@@ -15,9 +15,11 @@
       "note": "차량 판매가 아닌 브랜드 체험 공간으로, 서울 성동구 성수동에서 2027년 말까지 운영됩니다.",
       "photos": [
         {
-          "src": "https://view.asiae.co.kr/article/2026051814521172953",
+          "src": "https://raw.githubusercontent.com/uoros77-beep/benznews/main/news-img/2026-12-23-studio-seoul-extend.jpg",
           "alt": "메르세데스-벤츠 스튜디오 서울",
-          "credit": "아시아경제"
+          "credit": "아시아경제",
+          "w": 1160,
+          "h": 610
         }
       ],
       "links": [],
